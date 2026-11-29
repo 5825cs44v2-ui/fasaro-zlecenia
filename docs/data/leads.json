@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:52:14.377995+00:00",
+  "updated": "2026-11-29T06:57:42.212721+00:00",
   "count": 93,
   "new_count": 0,
   "leads": [
@@ -147,41 +147,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18485670",
-      "title": "Szukam firmy do ocieplenia elewacji domu, 240m²",
-      "description": "osoba prywatna • 240m² • w ciągu 3 miesięcy",
-      "url": "https://www.oferteo.pl/zlecenia-na-elewacje-ocieplenia-izolacje/kedzierzyn-kozle",
-      "city": "Pyskowice",
-      "distance_km": 29.2,
-      "published_at": "2026-11-24T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "w ciągu 3 miesięcy",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "240m²",
-      "id": "22a69104a260",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-24T18:16:36.729433+00:00",
-      "score": 96,
-      "score_label": "Bardzo trafne",
-      "service": "elewacje",
-      "service_label": "Elewacje",
-      "matched": [
-        "elewac",
-        "ociepl"
-      ],
-      "negatives": [],
-      "reasons": [
-        "Słowa: elewac, ociepl",
-        "29.2 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18389243",
       "title": "Zapytanie o tynkowanie elewacji, 151-200m²",
       "description": "osoba prywatna • 151-200m²",
@@ -248,6 +213,41 @@
       ],
       "contact_free": false,
       "contact_label": "Kontakt płatny"
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18485670",
+      "title": "Szukam firmy do ocieplenia elewacji domu, 240m²",
+      "description": "osoba prywatna • 240m² • w ciągu 3 miesięcy",
+      "url": "https://www.oferteo.pl/zlecenia-na-elewacje-ocieplenia-izolacje/kedzierzyn-kozle",
+      "city": "Pyskowice",
+      "distance_km": 29.2,
+      "published_at": "2026-11-24T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "w ciągu 3 miesięcy",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "240m²",
+      "id": "22a69104a260",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-24T18:16:36.729433+00:00",
+      "score": 93,
+      "score_label": "Bardzo trafne",
+      "service": "elewacje",
+      "service_label": "Elewacje",
+      "matched": [
+        "elewac",
+        "ociepl"
+      ],
+      "negatives": [],
+      "reasons": [
+        "Słowa: elewac, ociepl",
+        "29.2 km od Kędzierzyna-Koźla"
+      ]
     },
     {
       "source": "oferteo",
@@ -1298,40 +1298,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18455316",
-      "title": "Zapytanie o remont w domu, 21-50m²",
-      "description": "osoba prywatna • 21-50m² • w ciągu 6 miesięcy",
-      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
-      "city": "Urbanowice",
-      "distance_km": 13.0,
-      "published_at": "2026-11-19T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "w ciągu 6 miesięcy",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "21-50m²",
-      "id": "d0ff1550ed0e",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-19T13:00:46.248496+00:00",
-      "score": 45,
-      "score_label": "Możliwe",
-      "service": "remonty",
-      "service_label": "Remonty wnętrz",
-      "matched": [
-        "remont"
-      ],
-      "negatives": [],
-      "reasons": [
-        "Słowa: remont",
-        "13 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18488634",
       "title": "Zlecenie na remont łazienki w mieszkaniu, do 5m²",
       "description": "osoba prywatna • do 5m² • najbliższy wolny termin",
@@ -1432,6 +1398,40 @@
       ],
       "contact_free": false,
       "contact_label": "Kontakt płatny"
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18455316",
+      "title": "Zapytanie o remont w domu, 21-50m²",
+      "description": "osoba prywatna • 21-50m² • w ciągu 6 miesięcy",
+      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
+      "city": "Urbanowice",
+      "distance_km": 13.0,
+      "published_at": "2026-11-19T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "w ciągu 6 miesięcy",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "21-50m²",
+      "id": "d0ff1550ed0e",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-19T13:00:46.248496+00:00",
+      "score": 42,
+      "score_label": "Możliwe",
+      "service": "remonty",
+      "service_label": "Remonty wnętrz",
+      "matched": [
+        "remont"
+      ],
+      "negatives": [],
+      "reasons": [
+        "Słowa: remont",
+        "13 km od Kędzierzyna-Koźla"
+      ]
     },
     {
       "source": "oferteo",
@@ -2514,41 +2514,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18453199",
-      "title": "Zlecę malowanie 1 pomieszczenia, 21-50m²",
-      "description": "osoba prywatna • 21-50m² • w ciągu 3 miesięcy",
-      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
-      "city": "Krapkowice",
-      "distance_km": 23.2,
-      "published_at": "2026-11-19T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "w ciągu 3 miesięcy",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "21-50m²",
-      "id": "0e779d2e0744",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-19T08:39:40.380854+00:00",
-      "score": 31,
-      "score_label": "Do sprawdzenia",
-      "service": "remonty",
-      "service_label": "Remonty wnętrz",
-      "matched": [
-        "malowan",
-        "pomieszczen"
-      ],
-      "negatives": [],
-      "reasons": [
-        "Słowa: malowan, pomieszczen",
-        "23.2 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18488659",
       "title": "Dam zlecenie na malowanie 1 pomieszczenia, 11-20m²",
       "description": "osoba prywatna • 11-20m² • najbliższy wolny termin",
@@ -2790,6 +2755,41 @@
       ],
       "contact_free": false,
       "contact_label": "Kontakt płatny"
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18453199",
+      "title": "Zlecę malowanie 1 pomieszczenia, 21-50m²",
+      "description": "osoba prywatna • 21-50m² • w ciągu 3 miesięcy",
+      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
+      "city": "Krapkowice",
+      "distance_km": 23.2,
+      "published_at": "2026-11-19T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "w ciągu 3 miesięcy",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "21-50m²",
+      "id": "0e779d2e0744",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-19T08:39:40.380854+00:00",
+      "score": 28,
+      "score_label": "Do sprawdzenia",
+      "service": "remonty",
+      "service_label": "Remonty wnętrz",
+      "matched": [
+        "malowan",
+        "pomieszczen"
+      ],
+      "negatives": [],
+      "reasons": [
+        "Słowa: malowan, pomieszczen",
+        "23.2 km od Kędzierzyna-Koźla"
+      ]
     },
     {
       "source": "oferteo",
