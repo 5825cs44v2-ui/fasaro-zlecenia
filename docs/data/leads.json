@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:52:47.262534+00:00",
+  "updated": "2026-12-01T07:09:26.943174+00:00",
   "count": 93,
   "new_count": 0,
   "leads": [
@@ -670,41 +670,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18494161",
-      "title": "Szukam firmy do ocieplenia lub izolacji fundamentów domu typu bliźniak, 71-100m²",
-      "description": "osoba prywatna • 71-100m² • w ciągu 6 miesięcy",
-      "url": "https://www.oferteo.pl/zlecenia-na-ocieplanie-budynkow/kedzierzyn-kozle",
-      "city": "Pyskowice",
-      "distance_km": 29.2,
-      "published_at": "2026-11-26T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "w ciągu 6 miesięcy",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "71-100m²",
-      "id": "7ffd6e619321",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-26T08:43:30.106868+00:00",
-      "score": 62,
-      "score_label": "Trafne",
-      "service": "ocieplenia",
-      "service_label": "Ocieplenia",
-      "matched": [
-        "ociepl",
-        "izolac"
-      ],
-      "negatives": [],
-      "reasons": [
-        "Słowa: ociepl, izolac",
-        "29.2 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18441315",
       "title": "Zapytanie o remont lub wykończenie",
       "description": "osoba prywatna • najbliższy wolny termin",
@@ -839,6 +804,41 @@
       ],
       "contact_free": false,
       "contact_label": "Kontakt płatny"
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18494161",
+      "title": "Szukam firmy do ocieplenia lub izolacji fundamentów domu typu bliźniak, 71-100m²",
+      "description": "osoba prywatna • 71-100m² • w ciągu 6 miesięcy",
+      "url": "https://www.oferteo.pl/zlecenia-na-ocieplanie-budynkow/kedzierzyn-kozle",
+      "city": "Pyskowice",
+      "distance_km": 29.2,
+      "published_at": "2026-11-26T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "w ciągu 6 miesięcy",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "71-100m²",
+      "id": "7ffd6e619321",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-26T08:43:30.106868+00:00",
+      "score": 58,
+      "score_label": "Trafne",
+      "service": "ocieplenia",
+      "service_label": "Ocieplenia",
+      "matched": [
+        "ociepl",
+        "izolac"
+      ],
+      "negatives": [],
+      "reasons": [
+        "Słowa: ociepl, izolac",
+        "29.2 km od Kędzierzyna-Koźla"
+      ]
     },
     {
       "source": "oferteo",
@@ -1957,41 +1957,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18495162",
-      "title": "Dam zlecenie na malowanie 2 pomieszczeń, 51-100m²",
-      "description": "osoba prywatna • 51-100m² • najbliższy wolny termin",
-      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
-      "city": "Gogolin",
-      "distance_km": 21.6,
-      "published_at": "2026-11-26T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "najbliższy wolny termin",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "51-100m²",
-      "id": "e3e41e811d7c",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-26T10:00:41.797459+00:00",
-      "score": 34,
-      "score_label": "Możliwe",
-      "service": "remonty",
-      "service_label": "Remonty wnętrz",
-      "matched": [
-        "malowan",
-        "pomieszczen"
-      ],
-      "negatives": [],
-      "reasons": [
-        "Słowa: malowan, pomieszczen",
-        "21.6 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18444797",
       "title": "Zlecenie na remont łazienki w mieszkaniu, do 5m²",
       "description": "osoba prywatna • do 5m² • najbliższy wolny termin",
@@ -2440,6 +2405,41 @@
       "reasons": [
         "Słowa: wykonczen",
         "23.2 km od Kędzierzyna-Koźla"
+      ]
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18495162",
+      "title": "Dam zlecenie na malowanie 2 pomieszczeń, 51-100m²",
+      "description": "osoba prywatna • 51-100m² • najbliższy wolny termin",
+      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
+      "city": "Gogolin",
+      "distance_km": 21.6,
+      "published_at": "2026-11-26T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "najbliższy wolny termin",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "51-100m²",
+      "id": "e3e41e811d7c",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-26T10:00:41.797459+00:00",
+      "score": 31,
+      "score_label": "Do sprawdzenia",
+      "service": "remonty",
+      "service_label": "Remonty wnętrz",
+      "matched": [
+        "malowan",
+        "pomieszczen"
+      ],
+      "negatives": [],
+      "reasons": [
+        "Słowa: malowan, pomieszczen",
+        "21.6 km od Kędzierzyna-Koźla"
       ]
     },
     {
@@ -2931,41 +2931,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18468164",
-      "title": "Szukam ekipy do malowania 1 pomieszczenia, do 10m²",
-      "description": "osoba prywatna • do 10m² • najbliższy wolny termin",
-      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
-      "city": "Racibórz",
-      "distance_km": 28.8,
-      "published_at": "2026-11-21T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "najbliższy wolny termin",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "do 10m²",
-      "id": "b1e2c060d4e1",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-21T21:32:25.049674+00:00",
-      "score": 27,
-      "score_label": "Do sprawdzenia",
-      "service": "remonty",
-      "service_label": "Remonty wnętrz",
-      "matched": [
-        "malowan",
-        "pomieszczen"
-      ],
-      "negatives": [],
-      "reasons": [
-        "Słowa: malowan, pomieszczen",
-        "28.8 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18418708",
       "title": "Potrzebna firma do ocieplenia pianą PUR dachu, 136m²",
       "description": "osoba prywatna • 136m² • w ciągu 3 miesięcy",
@@ -3034,6 +2999,41 @@
       ],
       "contact_free": false,
       "contact_label": "Kontakt płatny"
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18468164",
+      "title": "Szukam ekipy do malowania 1 pomieszczenia, do 10m²",
+      "description": "osoba prywatna • do 10m² • najbliższy wolny termin",
+      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
+      "city": "Racibórz",
+      "distance_km": 28.8,
+      "published_at": "2026-11-21T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "najbliższy wolny termin",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "do 10m²",
+      "id": "b1e2c060d4e1",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-21T21:32:25.049674+00:00",
+      "score": 24,
+      "score_label": "Do sprawdzenia",
+      "service": "remonty",
+      "service_label": "Remonty wnętrz",
+      "matched": [
+        "malowan",
+        "pomieszczen"
+      ],
+      "negatives": [],
+      "reasons": [
+        "Słowa: malowan, pomieszczen",
+        "28.8 km od Kędzierzyna-Koźla"
+      ]
     },
     {
       "source": "oferteo",
@@ -3196,7 +3196,7 @@
       "contact_label": "Kontakt płatny",
       "is_new": false,
       "first_seen": "2026-11-21T09:41:34.261834+00:00",
-      "score": 22,
+      "score": 19,
       "score_label": "Do sprawdzenia",
       "service": "remonty",
       "service_label": "Remonty wnętrz",
