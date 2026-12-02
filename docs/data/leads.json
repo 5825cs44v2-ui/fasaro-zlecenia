@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:40:24.549539+00:00",
+  "updated": "2026-12-02T08:11:34.542024+00:00",
   "count": 92,
   "new_count": 0,
   "leads": [
@@ -1054,42 +1054,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18468576",
-      "title": "Potrzebna firma do ocieplenia dachu, 101-150m²",
-      "description": "osoba prywatna • 101-150m²",
-      "url": "https://www.oferteo.pl/zlecenia-na-ocieplanie-budynkow/kedzierzyn-kozle",
-      "city": "Kędzierzyn-Koźle",
-      "distance_km": 0.0,
-      "published_at": "2026-11-22T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "101-150m²",
-      "id": "19fd49e14d42",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-22T00:47:13.348330+00:00",
-      "score": 47,
-      "score_label": "Możliwe",
-      "service": "ocieplenia",
-      "service_label": "Ocieplenia",
-      "matched": [
-        "ociepl"
-      ],
-      "negatives": [
-        "dach"
-      ],
-      "reasons": [
-        "Słowa: ociepl",
-        "0 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18448797",
       "title": "Zapytanie o remont lub wykończenie",
       "description": "osoba prywatna • najbliższy wolny termin",
@@ -1224,6 +1188,42 @@
       ],
       "contact_free": false,
       "contact_label": "Kontakt płatny"
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18468576",
+      "title": "Potrzebna firma do ocieplenia dachu, 101-150m²",
+      "description": "osoba prywatna • 101-150m²",
+      "url": "https://www.oferteo.pl/zlecenia-na-ocieplanie-budynkow/kedzierzyn-kozle",
+      "city": "Kędzierzyn-Koźle",
+      "distance_km": 0.0,
+      "published_at": "2026-11-22T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "101-150m²",
+      "id": "19fd49e14d42",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-22T00:47:13.348330+00:00",
+      "score": 44,
+      "score_label": "Możliwe",
+      "service": "ocieplenia",
+      "service_label": "Ocieplenia",
+      "matched": [
+        "ociepl"
+      ],
+      "negatives": [
+        "dach"
+      ],
+      "reasons": [
+        "Słowa: ociepl",
+        "0 km od Kędzierzyna-Koźla"
+      ]
     },
     {
       "source": "oferteo",
@@ -1817,41 +1817,6 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18470356",
-      "title": "Zapytanie o remont lokalu usługowego, 500m²",
-      "description": "firma • 500m²",
-      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
-      "city": "Racibórz",
-      "distance_km": 28.8,
-      "published_at": "2026-11-22T06:00:00+00:00",
-      "deadline": null,
-      "deadline_text": "",
-      "cpv": "",
-      "organization": "",
-      "budget": null,
-      "area": "500m²",
-      "id": "8e165ed77598",
-      "contact_free": false,
-      "contact_label": "Kontakt płatny",
-      "is_new": false,
-      "first_seen": "2026-11-22T12:43:26.577263+00:00",
-      "score": 36,
-      "score_label": "Możliwe",
-      "service": "remonty",
-      "service_label": "Remonty wnętrz",
-      "matched": [
-        "remont",
-        "lokal"
-      ],
-      "negatives": [],
-      "reasons": [
-        "Słowa: remont, lokal",
-        "28.8 km od Kędzierzyna-Koźla"
-      ]
-    },
-    {
-      "source": "oferteo",
-      "source_label": "Oferteo",
       "external_id": "18462585",
       "title": "Dam zlecenie na malowanie 6 pomieszczeń, 101-200m²",
       "description": "osoba prywatna • 101-200m² • najbliższy wolny termin",
@@ -2165,9 +2130,9 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18468986",
-      "title": "Zlecenie na remont łazienki w domu jednorodzinnym, do 5m²",
-      "description": "osoba prywatna • do 5m²",
+      "external_id": "18470356",
+      "title": "Zapytanie o remont lokalu usługowego, 500m²",
+      "description": "firma • 500m²",
       "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
       "city": "Racibórz",
       "distance_km": 28.8,
@@ -2177,22 +2142,23 @@
       "cpv": "",
       "organization": "",
       "budget": null,
-      "area": "do 5m²",
-      "id": "92ffcd956a7f",
+      "area": "500m²",
+      "id": "8e165ed77598",
       "contact_free": false,
       "contact_label": "Kontakt płatny",
       "is_new": false,
-      "first_seen": "2026-11-22T08:44:33.651653+00:00",
+      "first_seen": "2026-11-22T12:43:26.577263+00:00",
       "score": 33,
       "score_label": "Możliwe",
       "service": "remonty",
       "service_label": "Remonty wnętrz",
       "matched": [
-        "remont"
+        "remont",
+        "lokal"
       ],
       "negatives": [],
       "reasons": [
-        "Słowa: remont",
+        "Słowa: remont, lokal",
         "28.8 km od Kędzierzyna-Koźla"
       ]
     },
@@ -2410,34 +2376,34 @@
     {
       "source": "oferteo",
       "source_label": "Oferteo",
-      "external_id": "18472101",
-      "title": "Zapotrzebowanie na wykończenie domu , 51-80m²",
-      "description": "osoba prywatna • 51-80m² • w ciągu 6 miesięcy",
+      "external_id": "18468986",
+      "title": "Zlecenie na remont łazienki w domu jednorodzinnym, do 5m²",
+      "description": "osoba prywatna • do 5m²",
       "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
       "city": "Racibórz",
       "distance_km": 28.8,
       "published_at": "2026-11-22T06:00:00+00:00",
       "deadline": null,
-      "deadline_text": "w ciągu 6 miesięcy",
+      "deadline_text": "",
       "cpv": "",
       "organization": "",
       "budget": null,
-      "area": "51-80m²",
-      "id": "85b6a3b2596b",
+      "area": "do 5m²",
+      "id": "92ffcd956a7f",
       "contact_free": false,
       "contact_label": "Kontakt płatny",
       "is_new": false,
-      "first_seen": "2026-11-22T18:37:32.604773+00:00",
-      "score": 31,
+      "first_seen": "2026-11-22T08:44:33.651653+00:00",
+      "score": 30,
       "score_label": "Do sprawdzenia",
       "service": "remonty",
       "service_label": "Remonty wnętrz",
       "matched": [
-        "wykonczen"
+        "remont"
       ],
       "negatives": [],
       "reasons": [
-        "Słowa: wykonczen",
+        "Słowa: remont",
         "28.8 km od Kędzierzyna-Koźla"
       ]
     },
@@ -2650,6 +2616,40 @@
       ],
       "contact_free": false,
       "contact_label": "Kontakt płatny"
+    },
+    {
+      "source": "oferteo",
+      "source_label": "Oferteo",
+      "external_id": "18472101",
+      "title": "Zapotrzebowanie na wykończenie domu , 51-80m²",
+      "description": "osoba prywatna • 51-80m² • w ciągu 6 miesięcy",
+      "url": "https://www.oferteo.pl/zlece-remont/kedzierzyn-kozle",
+      "city": "Racibórz",
+      "distance_km": 28.8,
+      "published_at": "2026-11-22T06:00:00+00:00",
+      "deadline": null,
+      "deadline_text": "w ciągu 6 miesięcy",
+      "cpv": "",
+      "organization": "",
+      "budget": null,
+      "area": "51-80m²",
+      "id": "85b6a3b2596b",
+      "contact_free": false,
+      "contact_label": "Kontakt płatny",
+      "is_new": false,
+      "first_seen": "2026-11-22T18:37:32.604773+00:00",
+      "score": 28,
+      "score_label": "Do sprawdzenia",
+      "service": "remonty",
+      "service_label": "Remonty wnętrz",
+      "matched": [
+        "wykonczen"
+      ],
+      "negatives": [],
+      "reasons": [
+        "Słowa: wykonczen",
+        "28.8 km od Kędzierzyna-Koźla"
+      ]
     },
     {
       "source": "oferteo",
