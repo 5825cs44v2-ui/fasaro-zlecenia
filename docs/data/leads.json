@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:04:22.979791+00:00",
+  "updated": "2026-12-04T06:29:22.416405+00:00",
   "count": 92,
   "new_count": 0,
   "leads": [
@@ -200,7 +200,7 @@
       "contact_label": "Kontakt płatny",
       "is_new": false,
       "first_seen": "2026-11-24T18:16:36.729433+00:00",
-      "score": 93,
+      "score": 90,
       "score_label": "Bardzo trafne",
       "service": "elewacje",
       "service_label": "Elewacje",
