@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:59:45.785786+00:00",
+  "updated": "2026-12-08T06:02:01.510904+00:00",
   "count": 92,
   "new_count": 0,
   "ntfy_topic": "fasaro-zlecenia-kk-4b7e2d91",
@@ -10,10 +10,10 @@
     {
       "id": "bzp",
       "label": "BZP / e-Zamówienia",
-      "status": "error",
-      "count": 0,
-      "note": "RetryError: HTTPSConnectionPool(host='ezamowienia.gov.pl', port=443): Max retries exceeded with url: /mo-board/api/v1/notice?NoticeType=ContractNotice&PublicationDateFrom=2026-12-05T04%3A59%3A45&PublicationDateTo=2026-12-08T04%3A59%3A45&PageSize=100&OrderType=Works&OrganizationProvince=PL16 (Caused ",
-      "ms": 3292
+      "status": "ok",
+      "count": 3,
+      "note": "pobrano 3 ogłoszeń (ostatnie 3 dni)",
+      "ms": 999
     },
     {
       "id": "epropublico",
@@ -21,7 +21,7 @@
       "status": "ok",
       "count": 11,
       "note": "pobrano 11 aktualnych ogłoszeń od 4 zamawiających",
-      "ms": 2385
+      "ms": 2211
     },
     {
       "id": "bip_kk",
@@ -29,7 +29,7 @@
       "status": "ok",
       "count": 25,
       "note": "pobrano 25 ogłoszeń",
-      "ms": 940
+      "ms": 812
     },
     {
       "id": "oferteo",
@@ -37,7 +37,7 @@
       "status": "ok",
       "count": 0,
       "note": "pobrano 0 zleceń z 12 kategorii (problemy: zlecenia-na-elewacje-ocieplenia-izolacje: HTTPError; zlecenia-na-ocieplanie-budynkow: HTTPError; zlecenia-na-ocieplanie-elewacji: HTTPError)",
-      "ms": 11221
+      "ms": 10780
     }
   ]
 }
