@@ -1,8 +1,46 @@
 {
-  "updated": "2026-12-30T05:15:26.992001+00:00",
-  "count": 92,
-  "new_count": 0,
+  "updated": "2026-12-30T13:02:58.421403+00:00",
+  "count": 93,
+  "new_count": 1,
   "leads": [
+    {
+      "source": "bzp",
+      "source_label": "BZP / e-Zamówienia",
+      "external_id": "2026/BZP 00624775/01",
+      "title": "Remont i wyposażenie Rodzinnych Domów dziecka w Powiecie Krapkowickim – inwestycja w infrastrukturę społeczną",
+      "description": "Remont i wyposażenie Rodzinnych Domów dziecka w Powiecie Krapkowickim – inwestycja w infrastrukturę społeczną",
+      "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/08df6666-8bfc-38cd-2a2b-3b0001db0478",
+      "city": "Krapkowice",
+      "distance_km": 23.2,
+      "published_at": "2026-12-30T11:17:53.077697+00:00",
+      "deadline": "2027-01-14T08:00:00+00:00",
+      "cpv": "45000000-7 (Roboty budowlane),45410000-4 (Tynkowanie),45430000-0 (Pokrywanie podłóg i ścian),71220000-6 (Usługi projektowania architektonicznego),71221000-3 (Usługi architektoniczne w zakresie obiektów budowlanych),71320000-7 (Usługi inżynieryjne w zakresie projektowania),45300000-0 (Roboty instalacyjne w budynkach),45400000-1 (Roboty wykończeniowe w zakresie obiektów budowlanych)",
+      "organization": "POWIAT KRAPKOWICKI",
+      "budget": null,
+      "id": "d9477c1beafc",
+      "contact_free": true,
+      "contact_label": "Kontakt darmowy",
+      "is_new": true,
+      "first_seen": "2026-12-30T13:02:58.421403+00:00",
+      "score": 79,
+      "score_label": "Bardzo trafne",
+      "service": "remonty",
+      "service_label": "Remonty wnętrz",
+      "matched": [
+        "tynk",
+        "remont",
+        "wykonczen",
+        "scian"
+      ],
+      "negatives": [
+        "projekt"
+      ],
+      "reasons": [
+        "Słowa: tynk, remont, wykonczen, scian",
+        "23.2 km od Kędzierzyna-Koźla",
+        "termin 14.01.2027"
+      ]
+    },
     {
       "source": "oferteo",
       "source_label": "Oferteo",
