@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T08:23:02.999106+00:00",
-  "count": 93,
-  "new_count": 0,
+  "updated": "2026-12-31T16:39:03.838393+00:00",
+  "count": 95,
+  "new_count": 2,
   "leads": [
     {
       "source": "bzp",
@@ -39,6 +39,81 @@
         "Słowa: tynk, remont, wykonczen, scian",
         "23.2 km od Kędzierzyna-Koźla",
         "termin 14.01.2027"
+      ]
+    },
+    {
+      "source": "bzp",
+      "source_label": "BZP / e-Zamówienia",
+      "external_id": "2026/BZP 00628080/01",
+      "title": "Poprawa efektywności energetycznej w budynkach użyteczności publicznej na terenie powiatu prudnickiego i głubczyckiego - Termomodernizacja Przedszkola Publicznego nr 3 w Głogówku",
+      "description": "Poprawa efektywności energetycznej w budynkach użyteczności publicznej na terenie powiatu prudnickiego i głubczyckiego - Termomodernizacja Przedszkola Publicznego nr 3 w Głogówku",
+      "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/08df6725-bc3f-63e3-2a2b-3b0001db15ed",
+      "city": "Głogówek",
+      "distance_km": 25.7,
+      "published_at": "2026-12-31T10:06:27.952833+00:00",
+      "deadline": "2027-01-19T09:00:00+00:00",
+      "cpv": "45000000-7 (Roboty budowlane),45210000-2 (Roboty budowlane w zakresie budynków),45450000-6 (Roboty budowlane wykończeniowe, pozostałe),45321000-3 (Izolacja cieplna),45331100-7 (Instalowanie centralnego ogrzewania),45311200-2 (Roboty w zakresie instalacji elektrycznych)",
+      "organization": "Gmina Głogówek",
+      "budget": null,
+      "id": "aaaa5b83ad18",
+      "contact_free": true,
+      "contact_label": "Kontakt darmowy",
+      "is_new": true,
+      "first_seen": "2026-12-31T16:39:03.838393+00:00",
+      "score": 64,
+      "score_label": "Trafne",
+      "service": "elewacje",
+      "service_label": "Elewacje",
+      "matched": [
+        "termomoderniz",
+        "modernizac",
+        "wykonczen",
+        "izolac"
+      ],
+      "negatives": [
+        "instalacj",
+        "elektryczn"
+      ],
+      "reasons": [
+        "Słowa: termomoderniz, modernizac, wykonczen, izolac",
+        "25.7 km od Kędzierzyna-Koźla",
+        "termin 19.01.2027"
+      ]
+    },
+    {
+      "source": "bzp",
+      "source_label": "BZP / e-Zamówienia",
+      "external_id": "2026/BZP 00628976/01",
+      "title": "Strefa Aktywności - Poligon Baborów - jedno miejsce, wiele możliwości",
+      "description": "Strefa Aktywności - Poligon Baborów - jedno miejsce, wiele możliwości",
+      "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/08df6736-fd8c-37ef-2a2b-3b0001db19c3",
+      "city": "Baborów",
+      "distance_km": 27.3,
+      "published_at": "2026-12-31T12:09:58.951618+00:00",
+      "deadline": "2027-01-18T10:00:00+00:00",
+      "cpv": "45000000-7 (Roboty budowlane),45223100-7 (Montaż konstrukcji metalowych),45422000-1 (Roboty ciesielskie),45261320-3 (Kładzenie rynien),45410000-4 (Tynkowanie),45262500-6 (Roboty murarskie i murowe),45233200-1 (Roboty w zakresie różnych nawierzchni),45233253-7 (Roboty w zakresie nawierzchni dróg dla pieszych)",
+      "organization": "Gmina Baborów",
+      "budget": null,
+      "id": "48ee304bded0",
+      "contact_free": true,
+      "contact_label": "Kontakt darmowy",
+      "is_new": true,
+      "first_seen": "2026-12-31T16:39:03.838393+00:00",
+      "score": 41,
+      "score_label": "Możliwe",
+      "service": "tynki",
+      "service_label": "Tynki i gładzie",
+      "matched": [
+        "tynk",
+        "murar"
+      ],
+      "negatives": [
+        "nawierzchn"
+      ],
+      "reasons": [
+        "Słowa: tynk, murar",
+        "27.3 km od Kędzierzyna-Koźla",
+        "termin 18.01.2027"
       ]
     },
     {
