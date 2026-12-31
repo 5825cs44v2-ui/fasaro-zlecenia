@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T16:39:03.838393+00:00",
+  "updated": "2026-12-31T22:29:35.501312+00:00",
   "count": 95,
-  "new_count": 2,
+  "new_count": 0,
   "leads": [
     {
       "source": "bzp",
@@ -58,7 +58,7 @@
       "id": "aaaa5b83ad18",
       "contact_free": true,
       "contact_label": "Kontakt darmowy",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-31T16:39:03.838393+00:00",
       "score": 64,
       "score_label": "Trafne",
@@ -97,7 +97,7 @@
       "id": "48ee304bded0",
       "contact_free": true,
       "contact_label": "Kontakt darmowy",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-31T16:39:03.838393+00:00",
       "score": 41,
       "score_label": "Możliwe",
