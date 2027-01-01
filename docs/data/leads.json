@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:08:21.448768+00:00",
+  "updated": "2027-01-01T11:40:23.982518+00:00",
   "count": 95,
   "new_count": 0,
   "leads": [
@@ -22,7 +22,7 @@
       "contact_label": "Kontakt darmowy",
       "is_new": false,
       "first_seen": "2026-12-30T13:02:58.421403+00:00",
-      "score": 79,
+      "score": 76,
       "score_label": "Bardzo trafne",
       "service": "remonty",
       "service_label": "Remonty wnętrz",

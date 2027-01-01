@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:08:21.448768+00:00",
+  "updated": "2027-01-01T11:40:23.982518+00:00",
   "count": 95,
   "new_count": 0,
   "ntfy_topic": "fasaro-zlecenia-kk-4b7e2d91",
@@ -13,7 +13,7 @@
       "status": "ok",
       "count": 15,
       "note": "pobrano 15 ogłoszeń (ostatnie 3 dni)",
-      "ms": 1067
+      "ms": 1145
     },
     {
       "id": "epropublico",
@@ -21,7 +21,7 @@
       "status": "ok",
       "count": 6,
       "note": "pobrano 6 aktualnych ogłoszeń od 4 zamawiających",
-      "ms": 1727
+      "ms": 2066
     },
     {
       "id": "bip_kk",
@@ -29,7 +29,7 @@
       "status": "ok",
       "count": 25,
       "note": "pobrano 25 ogłoszeń",
-      "ms": 1002
+      "ms": 816
     },
     {
       "id": "oferteo",
@@ -37,7 +37,7 @@
       "status": "ok",
       "count": 0,
       "note": "pobrano 0 zleceń z 12 kategorii (problemy: zlecenia-na-elewacje-ocieplenia-izolacje: HTTPError; zlecenia-na-ocieplanie-budynkow: HTTPError; zlecenia-na-ocieplanie-elewacji: HTTPError)",
-      "ms": 10004
+      "ms": 10766
     }
   ]
 }
